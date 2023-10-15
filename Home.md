@@ -1,1 +1,2 @@
-aisha
+Need statment.
+A Belagavi based industry needs an automatic or semiautomatic system to reduce human efforts and safety while loading unloading the raw materials into the production system to decrease the production time and increase the quality.
