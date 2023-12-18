@@ -61,6 +61,29 @@ T=36.41* 3.5* 10^-2
 
 T=1.264Nm
 
+Considering safety factor=1.264* 1.5=1.896kg/cm
+
+Each motor rpm =60rpm
+
+## Power 
+Arduino=5v
+
+Current=servo motor* 4
+
+Current=200mA* 4
+
+Current=800mA
+
+Power=V* I
+
+P=4* 800* 10^-3
+
+P=3.2W
+
+
+
+
+
 
 
 
