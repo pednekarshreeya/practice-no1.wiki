@@ -78,7 +78,11 @@ Power=V* I
 
 P=4* 800* 10^-3
 
-P=3.2W
+P=3.
+
+# circuit diagram
+![image](https://github.com/pednekarshreeya/practice-no1/assets/146642900/46e07678-bd4b-4389-982c-fae498295ab9)
+
 
 
 
